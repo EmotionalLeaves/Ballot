@@ -1,0 +1,105 @@
+@ Build your own sentences
+
+# Sentence basics | The simple rules behind every sentence.
+> Vietnamese word order is like English: who, does, what. "Tôi ăn cơm" = I eat rice. No verb endings, no plurals, no genders.
+## Saying no
+> Put "không" before a verb or describing word to make it negative. "Tôi không ăn thịt" = I don't eat meat.
+Tôi không ăn thịt | I don't eat meat
+Tôi không thích | I don't like it | | i don't like that
+Không đẹp | Not pretty | | it's not pretty
+Tôi không phải là người Việt | I'm not Vietnamese | Before a noun, use "không phải là". | i am not vietnamese
+Đừng đi | Don't go | "Đừng" + verb = don't (telling someone). | do not go
+Đừng nói | Don't say it | | don't tell
+Không ai biết | Nobody knows | | no one knows
+Không có gì cả | There's nothing at all | "Cả" at the end means "at all". | nothing at all
+## There is, I have
+> "Có" means both "to have" and "there is". "Có nước không?" = Is there water?
+Tôi có một con mèo | I have a cat | | i have one cat
+Ở đây có wifi không? | Is there wifi here? | | do you have wifi
+Có nhiều người | There are a lot of people | | many people
+Không có tiền | There's no money | | i have no money
+Tôi có thời gian | I have time | | i've got time
+Bạn có tiền không? | Do you have money?
+## Can, must, should
+> These go before the verb: có thể (can), phải (must), nên (should). Or put "được" after the verb for "can".
+có thể | can, be able to | | can; able to
+phải | must, have to | Also means right (side), and correct. | must; have to
+nên | should | | should; ought to
+được | can, allowed | After a verb: "Tôi nói được" = I can speak (it). | can; may; allowed
+Tôi có thể giúp bạn | I can help you
+Tôi phải đi làm | I have to go to work | | i must go to work
+Bạn nên ngủ sớm | You should sleep early | | you should go to bed early
+Tôi nói được tiếng Anh | I can speak English
+Ở đây hút thuốc được không? | Can I smoke here? | | is smoking allowed here
+Tôi không thể đi | I can't go | | i cannot go
+
+# Little words | Particles that make you sound natural.
+> Vietnamese adds small words at the end of sentences to add feeling. They are the difference between sounding like a textbook and sounding friendly.
+## End-of-sentence words
+nhé | okay? (soft suggestion) | Softens requests and plans: "Đi nhé" = let's go, okay? South: "nha". | okay; alright
+nha | okay? (soft, South) | Southern version of "nhé". | okay
+à | huh? (checking) | Turns a statement into "so you ...?": "Bạn mệt à?" = You're tired? | huh
+ạ | (polite ending) | Added to show respect to older people: "Cảm ơn ạ". | sir; ma'am; politely
+đi | go on, let's | Gives a friendly push: "Ăn đi" = go ahead, eat. | go ahead; let's
+chứ | of course, surely | "Được chứ" = Sure, of course. | of course
+mà | (insisting) you know | "Tôi nói rồi mà" = I told you already, you know. | you know
+nhỉ | isn't it? | Seeks agreement: "Đẹp nhỉ?" = Pretty, isn't it? | right; isn't it
+thôi | just, only, let's | "Một chút thôi" = just a little. | just; only
+luôn | right away, totally | "Đi luôn" = go right now. | right away; totally
+## Being polite
+Cảm ơn ạ | Thank you (to an older person) | | thank you respectfully
+Dạ, vâng ạ | Yes (very polite) | | yes sir; yes ma'am
+Cháu chào bà ạ | Hello, grandma (respectful) | How you'd greet an elderly woman. | hello ma'am
+Em cảm ơn anh | Thank you (from younger to an older man) | Using the person words makes it warm and polite. | thank you
+Mời anh uống nước | Please have some water (to an older man) | Offering a drink is a basic courtesy. | please have a drink
+Ăn đi | Go ahead and eat | | eat up
+Đi thôi | Let's go | | let's get going
+Được chứ | Sure, of course | | of course
+Đẹp nhỉ? | Pretty, isn't it? | | beautiful right
+
+# Connecting ideas | And, but, because, if.
+## Linking words
+và | and
+với | with, and | Also used casually: "Chờ tôi với!" = Wait for me! | with
+nhưng | but
+hay | or (in questions) | "Trà hay cà phê?" = Tea or coffee? | or
+hoặc | or (in statements) | | or
+cũng | also, too | Goes before the verb: "Tôi cũng thích" = I like it too. | too; also
+vì | because
+nên | so, therefore | Also means "should". | so; therefore
+nếu | if
+thì | then | Pairs with nếu: "Nếu mưa thì ở nhà" = If it rains, then stay home. | then
+khi | when (as a connector) | | when; while
+để | in order to, so that | "Học để nói" = learn in order to speak. | to; in order to
+## Linked sentences
+Tôi cũng vậy | Me too | | same here
+Trà hay cà phê? | Tea or coffee?
+Tôi muốn đi nhưng tôi bận | I want to go but I'm busy
+Vì mưa nên tôi ở nhà | Because it's raining, I'm staying home | "Vì ... nên ..." = because ..., so ... | i stayed home because of the rain
+Nếu bạn rảnh thì gọi tôi nhé | If you're free, call me | | call me if you are free
+Khi nào rảnh thì nói tôi nhé | Tell me when you're free | | let me know when you are free
+Tôi học tiếng Việt để nói chuyện với bạn | I'm learning Vietnamese to talk with you | | i learn vietnamese so i can talk to you
+Tôi thích phở và bánh mì | I like pho and bánh mì
+Tôi đi với bạn | I'll go with you | | i go with you
+
+# Daily routine | Describe your day, start to finish.
+## Morning to night
+Tôi dậy lúc sáu giờ | I get up at six | "Lúc" means at (a time). | i wake up at 6
+Tôi đánh răng | I brush my teeth | | brush teeth
+Tôi tắm | I take a shower | | i shower
+Tôi ăn sáng | I eat breakfast | | i have breakfast
+Tôi đi làm lúc bảy giờ | I go to work at seven | | i leave for work at 7
+Tôi ăn trưa | I eat lunch | | i have lunch
+Tôi về nhà lúc bốn giờ | I get home at four | | i come home at 4
+Tôi nấu bữa tối | I cook dinner | "Bữa" means meal. | i make dinner
+Tôi ăn tối | I eat dinner | | i have dinner
+Tôi xem phim | I watch a movie | | i watch movies
+Tôi đi ngủ lúc mười một giờ | I go to bed at eleven | | i go to sleep at 11
+## Talking about your day
+Hôm nay bạn làm gì? | What did you do today? | Also "what are you doing today?" depending on time. | what are you doing today
+Hôm nay thế nào? | How was today? | | how was your day
+Hôm nay tôi rất bận | I was very busy today | | i'm very busy today
+Hôm nay vui không? | Was today fun? | | did you have fun today
+Một ngày dài | A long day | | long day
+Tôi mệt nhưng vui | I'm tired but happy
+Ngày mai bạn làm gì? | What are you doing tomorrow?

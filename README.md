@@ -1,52 +1,41 @@
-# Ballot
+# Chào: learn Vietnamese
 
-A personal chief of staff for one first-time candidate. The robot inside is **the Chief**: it researches, drafts, schedules, tracks and reminds, and you do the human part: show up, speak, decide, shake hands.
+A free Android app for learning basic Vietnamese, made for practicing with a real Vietnamese speaker.
 
-Native Android (Kotlin, Jetpack Compose). Built entirely by GitHub Actions, so it can be made, updated and installed from a phone.
+- **Learn:** nearly 1,300 words and phrases in 43 topics, from greetings and pronouns to food, cooking,
+  feelings, plans, texting shorthand and grammar patterns. Each lesson opens with a short tip.
+- **Review:** spaced repetition (Leitner boxes) brings each word back just before you'd forget it.
+  Mistakes come back at the end of a session. No hearts, no lives, no ads.
+- **Talk:** a phrasebook for real conversations, a search across every word, a full-screen "show your
+  friend" view, and **My words** for anything your friend teaches you (it joins your reviews).
+- **Guide:** the six tones, tricky sounds, choosing "I" and "you" by age, and Northern vs Southern words.
+
+Audio uses the phone's own Vietnamese text-to-speech voice (free, offline once installed). Speaking
+exercises use the phone's speech recognition.
 
 ## Install
 
-1. Open the latest release on the repo's **Releases** page.
-2. Download `Ballot-<version>.apk` and open it. Allow installs from your browser if Android asks.
-3. Later releases install over the top and keep your data.
-
-## What's inside
-
-- **Home**: the single most useful thing to do now, with a three-line brief and a "too much" button.
-- **The Chief**: chat with voice input. Five modes (Strategist, Researcher, Writer, Coach, Clerk). Every fact cites a source; anything sent, posted, filed, signed or spent waits for your tap.
-- **Path**: eight stages from "find your reason" to "serve or regroup", each with an exit test.
-- **Compass, Ground, Briefing, Field, People, Gym, Studio, Vault, Campaign HQ**: the nine modules from the outline.
-
-## Free AI
-
-The Chief can think with a free AI service, no card needed. In setup (or Settings → AI services) pick one, tap **Open the key page**, copy the key, come back and tap **Paste key**, then **Connect**. Ballot recognises which service a key belongs to, asks the service which models it has today, picks one and tests it.
-
-| Service | Cost | What you need |
-| --- | --- | --- |
-| Google Gemini (recommended) | Free tier | A Google account |
-| Groq | Free tier | Email, Google or GitHub |
-| OpenRouter free models | Free models, about 50 requests a day | Google or GitHub |
-| Cerebras | Free tier | Email or Google |
-| Mistral | Free plan | Email and a phone number |
-| Claude, OpenAI | Paid per use | A payment method |
-
-Connect two free services and Ballot switches to the other when one is busy or has used up its day. "Free only" in Settings guarantees nothing ever costs money. Free services have no built-in web search, so Ballot adds a keyless search for them; the Chief still has to open the official page before it states any rule or deadline.
-
-Free tiers may use what you send to improve their models (Mistral's free plan says so; check each service's terms). Ballot sends only what each request needs.
-
-## Privacy
-
-Everything stays on the phone in an encrypted database (SQLCipher, key in the Android Keystore). Network calls go only to your AI provider and to pages being fetched, and are listed in Settings. No analytics, ads or trackers. Encrypted backups are started by you.
+Open the latest release on the [Releases page](../../releases/latest) and tap the `.apk`. Later versions
+install over it and keep your progress. The app checks for new versions by itself.
 
 ## Build
 
-- Every push runs the quality gates (lint, unit tests, agent evaluation set, Robolectric UI tests, compile).
-- Changing `VERSION` on main (or pushing a `v*` tag) runs the gates, builds a signed release APK, installs it on an emulator for a smoke test, then publishes a GitHub Release.
+GitHub Actions builds everything: `ci.yml` runs lint and tests on every push; `release.yml` builds the signed
+APK, starts it on an emulator, and publishes a release when `VERSION` changes on `main`.
 
-### Signing
+## Course content
 
-Every release is signed with the fixed key in `signing/` (see `signing/README.md`), so each one installs over the last and keeps your data. The release fails if the APK's signer doesn't match `signing/FINGERPRINT`. The repo is public, so only install Ballot from this repo's Releases page.
+The course lives in plain text in `app/src/main/assets/course/`, one file per section:
 
-## The improvement loop
+```
+@ Section
+# Unit title | blurb
+> tip (for the unit, or for the lesson when it follows ##)
+## Lesson title
+Vietnamese | English | optional note | other accepted answers; separated by semicolons
+```
 
-See `CLAUDE.md`, `LOOP_STATE.json`, `CHANGELOG.md`, `DECISIONS.md` and `FEATURES.md`. Add a file named `STOP` to the repo root to stop the loop.
+`CourseTest` checks every line: no duplicates, enough safe wrong options for every question, and a phrasebook
+that points at real items.
+
+The previous app in this repo (Ballot) is kept on the `ballot-archive` branch.

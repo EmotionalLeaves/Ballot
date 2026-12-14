@@ -1,0 +1,181 @@
+@ Time and people
+
+# Time and days | Make plans and talk about your week.
+## Today, tomorrow
+hôm nay | today
+hôm qua | yesterday
+ngày mai | tomorrow | Often just "mai". | tomorrow
+ngày kia | the day after tomorrow
+hôm kia | the day before yesterday
+bây giờ | now | | right now
+lúc nãy | a moment ago, earlier | | earlier; just now
+lát nữa | in a bit, later | | later; in a while
+sau này | later on, in the future | | in the future
+trước | before | | before; earlier
+sau | after | | after; later
+## Parts of the day
+buổi sáng | morning | Often just "sáng". | in the morning; morning
+buổi trưa | noon, midday | | noon; midday
+buổi chiều | afternoon | | in the afternoon
+buổi tối | evening | | in the evening
+ban đêm | night, at night | | night; at night
+sáng nay | this morning
+tối nay | tonight, this evening | | tonight
+tối qua | last night
+sáng mai | tomorrow morning
+## Week, month, year
+ngày | day
+tuần | week
+tháng | month
+năm nay | this year
+năm ngoái | last year
+năm sau | next year
+tuần này | this week
+tuần sau | next week
+tuần trước | last week
+tháng sau | next month
+cuối tuần | weekend | | the weekend
+mỗi ngày | every day | | daily
+## Days of the week
+> Days are numbered: Monday is "thứ hai" (the second day), through Saturday, "thứ bảy" (the seventh). Sunday is "chủ nhật".
+thứ hai | Monday
+thứ ba | Tuesday
+thứ tư | Wednesday
+thứ năm | Thursday
+thứ sáu | Friday
+thứ bảy | Saturday
+chủ nhật | Sunday
+Hôm nay là thứ mấy? | What day is it today? | | what day is today
+## Months and dates
+> Months are numbered too: "tháng một" (January) to "tháng mười hai" (December). January is also "tháng giêng".
+tháng một | January
+tháng hai | February
+tháng ba | March
+tháng tư | April
+tháng năm | May
+tháng sáu | June
+tháng bảy | July
+tháng tám | August
+tháng chín | September
+tháng mười | October
+tháng mười một | November
+tháng mười hai | December
+Hôm nay là ngày mấy? | What's the date today? | | what is the date
+sinh nhật | birthday
+Sinh nhật bạn là ngày nào? | When is your birthday? | | when's your birthday
+## Telling time
+> "Giờ" is hour or o'clock. "Rưỡi" means half past. "Kém" (North) means "to": "ba giờ kém mười" = ten to three.
+giờ | hour, o'clock | | hour; o'clock
+phút | minute
+giây | second (time) | | second
+tiếng | hour (duration) | "Hai tiếng" = two hours (how long). | hours
+Bây giờ là ba giờ | It's three o'clock now | | it is 3 o'clock
+ba giờ rưỡi | half past three | | three thirty; 3:30
+bảy giờ sáng | seven in the morning | | 7 am
+chín giờ tối | nine at night | | 9 pm
+mười giờ mười lăm | ten fifteen | | 10:15
+đúng giờ | on time | | on time
+muộn | late | South: "trễ". | late
+sớm | early
+Tôi làm việc từ bảy giờ sáng đến ba giờ rưỡi chiều | I work from 7 a.m. to 3:30 p.m. | "Từ ... đến ..." = from ... to ...
+## How often
+luôn luôn | always | | always
+thường | usually, often | | usually; often
+đôi khi | sometimes | | sometimes
+ít khi | rarely | | seldom; rarely
+không bao giờ | never
+lâu rồi | a long time ago, for a long time | | long ago; for a long time
+thỉnh thoảng | once in a while, occasionally | | occasionally; sometimes
+Bạn có rảnh không? | Are you free? | | are you available
+Khi nào bạn rảnh? | When are you free?
+
+# Family and friends | The people in your life.
+## Family
+gia đình | family
+bố | dad (North) | In the South: "ba". | dad; father
+ba | dad (South) | Also the number three. | dad; father
+mẹ | mom | In the South you may also hear "má". | mother; mom
+bố mẹ | parents | South: "ba mẹ". | parents
+anh trai | older brother
+chị gái | older sister
+em trai | younger brother
+em gái | younger sister
+anh chị em | siblings | | brothers and sisters; siblings
+con | child (son or daughter) | | child; kid
+con trai | son | Also means boy. | son; boy
+con gái | daughter | Also means girl. | daughter; girl
+ông bà | grandparents
+## Extended family
+bác | aunt or uncle (older than your parent) | | aunt; uncle
+dì | aunt (mom's sister) | | aunt
+cậu | uncle (mom's brother) | | uncle
+anh họ | older male cousin | | cousin
+em họ | younger cousin | | cousin
+họ hàng | relatives | | relatives; extended family
+## Partners and friends
+bạn bè | friends
+bạn thân | best friend, close friend | | best friend; close friend
+bạn trai | boyfriend
+bạn gái | girlfriend
+người yêu | sweetheart, partner | Literally "person (I) love". | partner; lover; boyfriend; girlfriend
+vợ | wife
+chồng | husband
+đồng nghiệp | coworker, colleague | | colleague; coworker
+hàng xóm | neighbor | | neighbor
+người lạ | stranger
+## Family sentences
+Bạn có anh chị em không? | Do you have brothers and sisters? | | do you have siblings
+Tôi là con một | I'm an only child | | i am an only child
+Đây là bạn trai tôi | This is my boyfriend | Drop "của": "bạn trai tôi" = my boyfriend.
+Bạn có gia đình chưa? | Are you married? | Literally "do you have a family yet?". | are you married yet
+Bạn có con chưa? | Do you have kids? | | do you have children
+Gia đình bạn ở đâu? | Where is your family?
+Bố mẹ bạn khỏe không? | How are your parents? | | are your parents well
+bạn của tôi | my friend | "Của" means of or belonging to. It's often dropped: "bạn tôi". | my friend
+
+# Body and health | Feeling sick, the doctor, body parts.
+## Body parts
+đầu | head
+tóc | hair
+mặt | face
+mắt | eye | | eyes
+mũi | nose
+miệng | mouth
+răng | tooth | | teeth
+tai | ear | | ears
+cổ | neck, throat | | neck; throat
+vai | shoulder | | shoulders
+tay | arm, hand | | hand; arm
+ngón tay | finger | | fingers
+chân | leg, foot | | foot; leg
+bụng | belly, stomach | | stomach; belly
+lưng | back | | back
+tim | heart
+da | skin
+## Feeling sick
+ốm | sick (North) | South: "bệnh". | sick; ill
+bệnh | sick, illness (South) | | sick; illness
+đau | pain, to hurt, sore | | hurt; pain; sore
+sốt | fever | | a fever
+ho | cough | | to cough
+cảm | cold (illness) | | a cold
+chóng mặt | dizzy
+buồn nôn | nauseous | | nausea; sick to my stomach
+Tôi bị ốm | I'm sick | "Bị" comes before bad things that happen to you. | i am sick; i'm ill
+Tôi đau đầu | I have a headache | | my head hurts
+Tôi đau bụng | I have a stomachache | | my stomach hurts
+Tôi bị cảm | I have a cold | | i caught a cold
+Tay tôi bị đau | My hand hurts | | i hurt my hand
+Tôi bị đứt tay | I cut my hand | "Đứt" means cut (skin). Useful in a kitchen. | i cut my finger
+## Doctor and medicine
+bác sĩ | doctor
+y tá | nurse
+bệnh viện | hospital
+thuốc | medicine | Also means cigarettes. | medicine; drug
+nhà thuốc | pharmacy | | drugstore; pharmacy
+khám bệnh | to see a doctor, checkup | | doctor's visit; checkup
+nghỉ ngơi | to rest | | rest
+Uống thuốc đi | Take your medicine | Medicine is "drunk" in Vietnamese, even pills. | take medicine
+Bạn nên nghỉ ngơi | You should rest | "Nên" means should. | you should get some rest
+Mau khỏe nhé | Get well soon | | feel better soon
+Tôi cần đi bác sĩ | I need to see a doctor | | i need a doctor

@@ -23,14 +23,8 @@ jobs:
           distribution: temurin
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
-      - name: Lint, unit tests, agent evals, migrations, compile
+      - name: Lint, unit tests, compile
         run: ./gradlew --no-daemon --stacktrace lintDebug testDebugUnitTest assembleDebug 2>&1 | tee build.log; exit ${PIPESTATUS[0]}
-      - name: Print exported Room schemas (so they can be committed for migration tests)
-        if: always()
-        run: |
-          if [ ! -d app/schemas ]; then ./gradlew --no-daemon -q :app:kspDebugKotlin --rerun || true; fi
-          find . -path "*schemas*" -name "*.json" -not -path "./.git/*" | while read -r f; do echo "=== SCHEMA $f"; cat "$f"; echo "=== END SCHEMA"; done
-          true
       - name: Summarise errors
         if: failure()
         run: |

@@ -1,8 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Ballot" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/calm_paper</item>
+    <style name="Theme.Chao" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@color/calm_paper</item>
-        <item name="android:colorAccent">@color/calm_teal</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
 </resources>

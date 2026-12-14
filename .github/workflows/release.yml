@@ -28,7 +28,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
-      - name: Lint and unit tests (scoring, math, deadlines, migrations, agent evals, UI)
+      - name: Lint and unit tests (course content, review schedule, answer checking)
         run: ./gradlew --no-daemon --stacktrace lintRelease testDebugUnitTest
 
   build:
@@ -46,30 +46,30 @@ jobs:
         run: |
           NAME="$(tr -d '[:space:]' < VERSION)"
           if [ "$GITHUB_REF_TYPE" = "tag" ]; then NAME="${GITHUB_REF_NAME#v}"; fi
-          echo "BALLOT_VERSION_NAME=$NAME" >> "$GITHUB_ENV"
-          # The version code comes from VERSION itself (0.3.6 -> 30600), not from the CI run count, so it only ever
+          echo "APP_VERSION_NAME=$NAME" >> "$GITHUB_ENV"
+          # The version code comes from VERSION itself (1.0.0 -> 1000000), not from the CI run count, so it only ever
           # goes up with the version and never resets if the workflow is renamed. Android refuses a lower code.
           IFS=. read -r MA MI PA <<< "${NAME%%-*}"
           CODE=$(( ${MA:-0} * 1000000 + ${MI:-0} * 10000 + ${PA:-0} * 100 ))
           if [ "$CODE" -le 1100 ]; then echo "::error::Version code $CODE would not be above the old run-number codes"; exit 1; fi
-          echo "BALLOT_VERSION_CODE=$CODE" >> "$GITHUB_ENV"
+          echo "APP_VERSION_CODE=$CODE" >> "$GITHUB_ENV"
       # Signed with the fixed key in signing/ so each release installs over the last and keeps data.
       # The fingerprint check stops a release that would not install over the previous one.
       - name: Build signed release APK
         run: |
           ./gradlew --no-daemon --stacktrace assembleRelease
-          cp app/build/outputs/apk/release/app-release.apk "Ballot-${BALLOT_VERSION_NAME}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "Chao-${APP_VERSION_NAME}.apk"
       - name: Check signing key is the pinned one
         run: |
           SIGNER="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner"
-          GOT="$("$SIGNER" verify --print-certs "Ballot-${BALLOT_VERSION_NAME}.apk" | grep -m1 'SHA-256 digest' | awk '{print $NF}')"
+          GOT="$("$SIGNER" verify --print-certs "Chao-${APP_VERSION_NAME}.apk" | grep -m1 'SHA-256 digest' | awk '{print $NF}')"
           WANT="$(tr -d '[:space:]' < signing/FINGERPRINT)"
           echo "signer: $GOT"
           if [ "$GOT" != "$WANT" ]; then echo "::error::Release is signed with a different key ($GOT); it would not install over the last APK"; exit 1; fi
       - uses: actions/upload-artifact@v4
         with:
           name: apk
-          path: Ballot-*.apk
+          path: Chao-*.apk
 
   smoke:
     needs: build
@@ -93,10 +93,10 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
-            adb install -r Ballot-*.apk
-            adb shell am start -W -n com.emotionalleaves.ballot/.MainActivity
+            adb install -r Chao-*.apk
+            adb shell am start -W -n com.emotionalleaves.chao/.MainActivity
             sleep 20
-            adb shell pidof com.emotionalleaves.ballot
+            adb shell pidof com.emotionalleaves.chao
             adb logcat -d -s AndroidRuntime:E | tail -50
 
   publish:
@@ -115,16 +115,16 @@ jobs:
       # A checksum and the signing fingerprint beside the APK, so a download can be checked against what was built.
       - name: Checksum
         run: |
-          for f in Ballot-*.apk; do sha256sum "$f" > "$f.sha256"; done
+          for f in Chao-*.apk; do sha256sum "$f" > "$f.sha256"; done
           printf '\n\nSigning certificate SHA-256: %s\n' "$(tr -d '[:space:]' < signing/FINGERPRINT)" >> RELEASE_NOTES.md
-          cat Ballot-*.apk.sha256
+          cat Chao-*.apk.sha256
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.TAG }}
           target_commitish: ${{ github.sha }}
-          name: Ballot ${{ env.TAG }}
+          name: Chào ${{ env.TAG }}
           files: |
-            Ballot-*.apk
-            Ballot-*.apk.sha256
+            Chao-*.apk
+            Chao-*.apk.sha256
           body_path: RELEASE_NOTES.md
           fail_on_unmatched_files: true

@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Ballot"
+rootProject.name = "Chao"
 include(":app")
