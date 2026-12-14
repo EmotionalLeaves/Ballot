@@ -101,6 +101,29 @@ fun TalkScreen(app: AppState, padding: PaddingValues) {
             )
         }
 
+        if (adding) {
+            item(key = "add-form") {
+                AddWordCard(
+                    startVi = if (query.any { it.code > 127 }) query else "",
+                    startEn = if (query.isNotBlank() && query.none { it.code > 127 }) query else "",
+                    onCancel = { adding = false },
+                    onSave = { vi, en, note ->
+                        val today = app.today()
+                        val id = "my-" + System.currentTimeMillis()
+                        app.store.update {
+                            it.copy(
+                                myWords = it.myWords + MyWord(id, vi.trim(), en.trim(), note.trim()),
+                                cards = it.cards + (id to CardState(box = 1, due = today)),
+                            )
+                        }
+                        adding = false
+                        query = ""
+                    },
+                )
+            }
+            return@LazyColumn
+        }
+
         if (query.isNotBlank()) {
             if (results.isEmpty()) {
                 item {
@@ -180,26 +203,6 @@ fun TalkScreen(app: AppState, padding: PaddingValues) {
         }
     }
 
-    if (adding) {
-        AddWordDialog(
-            startVi = if (query.any { it.code > 127 }) query else "",
-            startEn = if (query.isNotBlank() && query.none { it.code > 127 }) query else "",
-            onDismiss = { adding = false },
-            onSave = { vi, en, note ->
-                val today = app.today()
-                val id = "my-" + System.currentTimeMillis()
-                app.store.update {
-                    it.copy(
-                        myWords = it.myWords + MyWord(id, vi.trim(), en.trim(), note.trim()),
-                        cards = it.cards + (id to CardState(box = 1, due = today)),
-                    )
-                }
-                adding = false
-                query = ""
-            },
-        )
-    }
-
     deleting?.let { w ->
         AlertDialog(
             onDismissRequest = { deleting = null },
@@ -237,24 +240,24 @@ fun PhraseRow(app: AppState, item: Item, flat: Boolean = false, onDelete: (() ->
 }
 
 @Composable
-private fun AddWordDialog(startVi: String, startEn: String, onDismiss: () -> Unit, onSave: (String, String, String) -> Unit) {
-    var vi by remember { mutableStateOf(startVi) }
-    var en by remember { mutableStateOf(startEn) }
-    var note by remember { mutableStateOf("") }
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text("Add a word") },
-        text = {
-            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text("Tip: hand your phone to your friend to type the Vietnamese.", style = MaterialTheme.typography.bodySmall)
-                OutlinedTextField(value = vi, onValueChange = { vi = it }, label = { Text("Vietnamese") }, singleLine = true)
-                OutlinedTextField(value = en, onValueChange = { en = it }, label = { Text("Meaning in English") }, singleLine = true)
-                OutlinedTextField(value = note, onValueChange = { note = it }, label = { Text("Note (optional)") })
+private fun AddWordCard(startVi: String, startEn: String, onCancel: () -> Unit, onSave: (String, String, String) -> Unit) {
+    var vi by rememberSaveable { mutableStateOf(startVi) }
+    var en by rememberSaveable { mutableStateOf(startEn) }
+    var note by rememberSaveable { mutableStateOf("") }
+    Surface(color = MaterialTheme.colorScheme.surfaceContainer, shape = RoundedCornerShape(20.dp)) {
+        Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Add a word", style = MaterialTheme.typography.titleMedium)
+            Text("Tip: hand your phone to your friend to type the Vietnamese.", style = MaterialTheme.typography.bodySmall)
+            OutlinedTextField(value = vi, onValueChange = { vi = it }, label = { Text("Vietnamese") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+            OutlinedTextField(value = en, onValueChange = { en = it }, label = { Text("Meaning in English") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+            OutlinedTextField(value = note, onValueChange = { note = it }, label = { Text("Note (optional)") }, modifier = Modifier.fillMaxWidth())
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Spacer(Modifier.weight(1f))
+                TextButton(onClick = onCancel) { Text("Cancel") }
+                Button(onClick = { onSave(vi, en, note) }, enabled = vi.isNotBlank() && en.isNotBlank()) { Text("Save") }
             }
-        },
-        confirmButton = { Button(onClick = { onSave(vi, en, note) }, enabled = vi.isNotBlank() && en.isNotBlank()) { Text("Save") } },
-        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
-    )
+        }
+    }
 }
 
 /** Full-screen view for showing a phrase to someone, in big text. */
