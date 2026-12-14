@@ -23,7 +23,7 @@ import org.robolectric.annotation.Config
 
 /** Drives the real app like a person would: a whole lesson, a review, and every tab. */
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [34])
+@Config(sdk = [34], qualifiers = "w411dp-h891dp-xxhdpi")
 class AppFlowTest {
     @get:Rule val rule = createAndroidComposeRule<MainActivity>()
 
@@ -31,7 +31,12 @@ class AppFlowTest {
         rule.onAllNodesWithText(text, substring = substring).fetchSemanticsNodes().isNotEmpty()
 
     private fun SemanticsNodeInteractionsProvider.tap(text: String, substring: Boolean = false) =
-        onAllNodesWithText(text, substring = substring).onFirst().performClick()
+        onAllNodesWithText(text, substring = substring).onFirst().scrollAndClick()
+
+    private fun androidx.compose.ui.test.SemanticsNodeInteraction.scrollAndClick() {
+        try { performScrollTo() } catch (_: Throwable) { }
+        performClick()
+    }
 
     /** Answers whatever step is on screen correctly, then continues. Returns false when the session is over. */
     private fun answerCurrent(app: AppState): Boolean {
@@ -42,9 +47,9 @@ class AppFlowTest {
         when (step) {
             is Step.Teach -> rule.tap("Got it")
             is Step.PickMeaning -> rule.tap(step.item.en)
-            is Step.PickVietnamese, is Step.Listen -> rule.onAllNodesWithText(step.item.vi).onLast().performClick()
+            is Step.PickVietnamese, is Step.Listen -> rule.onAllNodesWithText(step.item.vi).onLast().scrollAndClick()
             is Step.Build -> {
-                step.item.words.forEach { w -> rule.onAllNodesWithText(w).onLast().performClick(); rule.waitForIdle() }
+                step.item.words.forEach { w -> rule.onAllNodesWithText(w).onLast().scrollAndClick(); rule.waitForIdle() }
                 rule.tap("Check")
             }
             is Step.TypeIt -> {
@@ -55,7 +60,8 @@ class AppFlowTest {
         }
         rule.waitForIdle()
         if (step !is Step.Teach && step !is Step.SayIt) {
-            assertTrue("Expected a right answer for ${step::class.simpleName} ${step.item.vi}", s.feedback?.grade != com.emotionalleaves.chao.core.Grade.Wrong)
+            val g = s.feedback?.grade
+            assertTrue("Expected a right answer for ${step::class.simpleName} ${step.item.vi}, got $g", g != null && g != com.emotionalleaves.chao.core.Grade.Wrong)
             rule.tap("Continue")
         }
         rule.waitForIdle()
